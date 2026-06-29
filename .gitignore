@@ -1,0 +1,16 @@
+#Files
+Icon
+.ds_store
+package-lock.json
+secret.ms
+
+#Extenciones
+*.tmLanguage.json
+*.log
+*.jsonl
+*.firebase
+*.meme.cache
+
+#Folder
+node_modules
+*_Build
